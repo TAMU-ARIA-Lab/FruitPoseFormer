@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="FruitPoseFormer — multi-instance fruit pose estimation" width="100%">
-
 # FruitPoseFormer
 
 ### Multi-Instance Fruit Pose Estimation with Support-Conditioned Spatial Readout
