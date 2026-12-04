@@ -24,7 +24,7 @@ FruitPoseFormer estimates a set of fruit instances and their ordered 2D semantic
 
 ## Qualitative examples
 
-<img src="assets/qualitative.png" alt="Strawberry, Apple and Tomato pose examples reproduced from the manuscript" width="100%">
+<img src="assets/FruitPoseFormer_qual_main.drawio.png" alt="Strawberry, Apple and Tomato pose examples reproduced from the manuscript" width="100%">
 
 These are paper figures. See [asset provenance](assets/ASSET_SOURCES.md) and the [evaluation contract](docs/evaluation.md) for interpretation.
 
