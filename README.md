@@ -18,7 +18,7 @@ FruitPoseFormer estimates a set of fruit instances and their ordered 2D semantic
 
 ## Overview
 
-<img src="assets/architecture.png" alt="FruitPoseFormer architecture from the supplied manuscript: geometry-aware instances, spatial landmark readout, and quality selection" width="100%">
+<img src="assets/FruitPoseFormer.drawio.pdf" alt="FruitPoseFormer architecture from the supplied manuscript: geometry-aware instances, spatial landmark readout, and quality selection" width="100%">
 
 - **Full-image prediction.** Instance discovery and landmark estimation share a neural estimator; no external detector supplies RGB crops.
 - **Spatial landmark readout.** Semantic landmark states read a shared 25 × 25 lattice within each predicted support and decode coordinates by expectation.
