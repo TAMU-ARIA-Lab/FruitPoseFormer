@@ -4,7 +4,7 @@
 
 ### Multi-Instance Fruit Pose Estimation with Support-Conditioned Spatial Readout
 
-Al Bashir · Razia Sultana Rimi · Partho Ghose · Robert G. Hardin · Joshua Peeples · Azlan Zahid
+Al Bashir · Razia Sultana Rimi · Partho Ghose · Robert G. Hardin · Joshua Peeples · Azlan Zahid*
 
 **[Manuscript](paper/README.md) · [Architecture](docs/architecture.md) · [Models](docs/models.md) · [Data](docs/datasets.md) · [Reproduction](docs/reproduction.md) · [Citation](#citation)**
 
