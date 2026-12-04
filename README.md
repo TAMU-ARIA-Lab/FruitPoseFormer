@@ -14,7 +14,6 @@ Al Bashir · Razia Sultana Rimi · Partho Ghose · Robert G. Hardin · Joshua Pe
 
 FruitPoseFormer estimates a set of fruit instances and their ordered 2D semantic landmarks directly from full RGB images. Geometry-aware instance queries predict fruit supports. A support-conditioned spatial landmark readout (**SLR1**) decodes continuous coordinates from spatial distributions. A fitted pose-quality readout (**PQR1**) selects among surviving poses using objectness and distribution statistics.
 
-> **Release preparation.** This repository layout documents the supplied manuscript. Final implementation files, checkpoint/readout identities, downloadable artifacts, and licenses are being assembled. The numbers below are manuscript-reported; this staging package does not contain trained weights or a runnable model implementation.
 
 ## Overview
 
